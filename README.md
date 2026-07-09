@@ -150,7 +150,7 @@ The project automatically exports:
 
 ## 👩‍💻 Author
 
-Sonia Ghosh
+Md Zeeshan Khan
 
 ---
 
